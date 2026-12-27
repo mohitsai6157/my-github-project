@@ -1,2 +1,2 @@
-Git practice notes
+Git notes: branches
 Week 4: Version control
